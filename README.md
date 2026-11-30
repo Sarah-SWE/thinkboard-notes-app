@@ -10,7 +10,7 @@ ThinkBoard is a full-stack note-taking web app built with the MERN stack. It let
 
 >View all notes as cards with title, content preview, and creation date
 
->Create new notes through a simple form
+*Create new notes through a simple form
 
 -Edit and delete existing notes
 
