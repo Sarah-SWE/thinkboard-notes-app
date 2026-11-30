@@ -54,24 +54,18 @@ cd Backend
 npm install
 ```
 
-## API Endpoints
-
-| Method | Endpoint | Description |
-@@ -31,29 +39,3 @@ cd Backend
-npm install
-
-```
 Create a `.env` file:
-```
 
+```env
 MONGO_URI=your_mongodb_connection_string
 PORT=5000
+```
 
-````
 Then run:
+
 ```bash
 npm run dev
-````
+```
 
 ### Frontend
 
