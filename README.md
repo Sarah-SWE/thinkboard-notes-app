@@ -20,9 +20,13 @@ ThinkBoard is a full-stack note-taking web app built with the MERN stack. It let
 ## Tech Stack
 
 **Frontend:** React, Vite, React Router, Tailwind CSS v4, DaisyUI, Axios, React Hot Toast, Lucide React
+
 **Backend:** Node.js, Express, Mongoose
+
 **Database:** MongoDB (Atlas)
+
 **Rate Limiting:** Upstash Redis
+
 **Deployment:** Render
 
 ## API Endpoints
