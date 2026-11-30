@@ -9,12 +9,19 @@ ThinkBoard is a full-stack note-taking web app built with the MERN stack. It let
 ## Features
 
 -View all notes as cards with title, content preview, and creation date
+
 -Create new notes through a simple form
+
 -Edit and delete existing notes
+
 -Toast notifications for success and error feedback
+
 -Loading and rate-limit states handled in the UI
+
 -Rate limiting on the API using Upstash Redis
+
 -Responsive UI themed with DaisyUI (Nord)
+
 -RESTful API for notes
 
 ## Tech Stack
